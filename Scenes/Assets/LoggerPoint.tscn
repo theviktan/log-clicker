@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bodoe5xsxn1u8"]
+
+[ext_resource type="PackedScene" uid="uid://b88pp8rr58uql" path="res://Assets/Collectables/LoggingPoint_Coin.glb" id="1_awy5s"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_22jdc"]
+radius = 0.16668852
+
+[node name="LoggerPoint" type="Node3D" unique_id=1759724964]
+
+[node name="LoggingPoint_Coin" parent="." unique_id=2079342968 instance=ExtResource("1_awy5s")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=908692832]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1703863883]
+shape = SubResource("SphereShape3D_22jdc")
