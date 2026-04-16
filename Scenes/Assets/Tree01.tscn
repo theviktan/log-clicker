@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dceug8da4bn7n"]
+
+[ext_resource type="PackedScene" uid="uid://65b6scrkwl1i" path="res://Assets/Trees/Lowpoly_Tree_01.glb" id="1_uwpk7"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0uwwn"]
+height = 7.867676
+radius = 1.5
+
+[node name="Tree01" type="Node3D" unique_id=1014713475]
+
+[node name="Lowpoly_Tree_01" parent="." unique_id=202596828 instance=ExtResource("1_uwpk7")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=95276669]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1007907343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.801361, 0)
+shape = SubResource("CylinderShape3D_0uwwn")
